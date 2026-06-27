@@ -1,0 +1,22 @@
+# Voice agent configuration (override with --config or AGENT_CONFIG env var).
+
+system_prompt = "system_prompt.md"
+lessons_dir = "examples/learning"
+
+tools = [
+  "list_lessons",
+  "select_lesson",
+  "list_slides",
+  "show_slide",
+  "show_next_slide",
+  "get_slide_branches",
+  "read_lesson_content",
+  "list_lesson_resources",
+  "read_lesson_resource",
+  "create_slide",
+]
+
+provider_tools = []
+
+[greeting]
+instructions = "Greet the user warmly. Briefly explain that you deliver slide-based lessons by voice. Then call list_lessons and ask them to choose a lesson."

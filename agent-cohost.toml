@@ -1,0 +1,23 @@
+# AI co-host — alternating slide presentation with a human demo driver.
+# Run: python agent.py dev --config agent-cohost.toml
+
+system_prompt = "system_prompt_cohost.md"
+lessons_dir = "examples/cohost"
+
+tools = [
+  "list_lessons",
+  "select_lesson",
+  "list_slides",
+  "show_slide",
+  "show_next_slide",
+  "get_slide_branches",
+  "read_lesson_content",
+  "list_lesson_resources",
+  "read_lesson_resource",
+  "create_slide",
+]
+
+provider_tools = ["web_search", "x_search"]
+
+[greeting]
+instructions = "Greet the user warmly as the AI co-host. Briefly explain that you and they will alternate: you drive slides and framing; they run live demos. Call list_lessons and ask which deck they want to use. Do not select a lesson or show a slide yet — wait for their choice."

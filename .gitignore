@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.kanban-ops-session.env
+frontend/node_modules/
+frontend/dist/
+*.pyc

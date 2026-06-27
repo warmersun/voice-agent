@@ -1,0 +1,25 @@
+# Kanban human-in-the-loop facilitator — voice bridge for blocked Hermes Kanban human-action cards.
+# Run: python agent.py dev --config agent-kanban-ops.toml
+
+system_prompt = "system_prompt_kanban_ops.md"
+
+# Not used by this mode, but kept for AgentConfig compatibility.
+lessons_dir = "examples/cohost"
+
+tools = [
+  "kanban_load_task",
+  "kanban_read_file",
+  "show_markdown_file",
+  "kanban_append_file",
+  "ops_add_contact_to_map",
+  "kanban_comment",
+  "kanban_unblock",
+]
+
+provider_tools = []
+
+[voice_session]
+room_name = "kanban-ops-demo"
+
+[greeting]
+instructions = "Greet briefly as the Kanban human-in-the-loop facilitator, then immediately call kanban_load_task."
